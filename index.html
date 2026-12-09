@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#5b1d2a">
+<title>新買醉・宜蘭店 營業明細</title>
+<link rel="preconnect" href="https://docs.google.com" crossorigin>
+<script>
+var SHEET='14QEaOb_8EqNlxecKYEh1QpeF2wwMseSjxAUrTBuuiZA',KEY='nmz_yl_v1',T0=Date.now();
+window.cb=function(r){
+  try{var s=r.table.rows[0].c[0].v;var d=JSON.parse(s);
+    try{localStorage.setItem(KEY,s)}catch(e){}
+    window.__data=d;if(window.render)render(d,false);
+  }catch(e){if(window.fail)fail()}
+};
+(function(){var sc=document.createElement('script');
+  sc.src='https://docs.google.com/spreadsheets/d/'+SHEET+'/gviz/tq?tqx=responseHandler:cb&headers=0&range=A1&_='+Date.now();
+  sc.onerror=function(){if(window.fail)fail()};
+  document.head.appendChild(sc);})();
+</script>
+<style>
+:root{--wine:#5b1d2a;--wine2:#7a2a38;--gold:#c8a25e;--cream:#f6efe3;--ink:#211b18;--muted:#8a7f76;--line:#ece4d8}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:480px;margin:0 auto;padding:max(10px,env(safe-area-inset-top)) 10px 28px}
+.hero{background:var(--wine);color:var(--cream);border-radius:22px;padding:22px 22px 20px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(200,162,94,.28),rgba(200,162,94,0) 70%)}
+.brand{font-size:12px;letter-spacing:.18em;color:var(--gold);margin:0}
+.lbl{font-size:14px;margin:14px 0 2px;color:rgba(246,239,227,.75)}
+.big{margin:0;font-family:"Songti TC","Noto Serif TC",serif;font-weight:700;font-size:44px;line-height:1.15;font-variant-numeric:tabular-nums}
+.sub{margin:6px 0 0;font-size:13px;color:rgba(246,239,227,.7)}
+.prog{margin-top:16px;height:4px;border-radius:2px;background:rgba(246,239,227,.18)}.prog i{display:block;height:4px;border-radius:2px;background:var(--gold)}
+.pace{display:flex;justify-content:space-between;gap:8px;margin-top:8px;font-size:12.5px;color:rgba(246,239,227,.75)}.pace b{color:var(--cream);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:14px 0 22px;border:1px solid var(--line);border-radius:16px;background:#fffdf9}
+.stat{padding:12px 10px 11px;text-align:center}.stat+.stat{border-left:1px solid var(--line)}
+.stat span{display:block;font-size:12px;color:var(--muted)}.stat b{display:block;margin-top:3px;font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+.h{display:flex;align-items:baseline;justify-content:space-between;margin:0 4px 6px}.h p{margin:0;font-size:15px;font-weight:600}.h span{font-size:12px;color:var(--muted)}
+ul{list-style:none;margin:0;padding:0}
+.row{display:flex;align-items:center;gap:10px;padding:7px 6px;border-bottom:1px solid #f3eee6}.row.we{background:#fbf7f0}
+.dt{width:46px;line-height:1.15}.dt b{display:block;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}.dt span{font-size:11.5px;color:var(--muted)}
+.bar{flex:1;height:8px;border-radius:4px;background:#f0e9de}.bar i{display:block;height:8px;border-radius:4px;background:var(--wine2)}.bar i.best{background:var(--gold)}
+.amt{width:96px;text-align:right;line-height:1.15}.amt b{display:block;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}.amt span{font-size:11.5px;color:var(--muted)}
+.foot{margin:16px 4px 0;font-size:12px;color:#a89d92;line-height:1.6}
+.sk{background:linear-gradient(90deg,#f3eee6 25%,#faf6ef 50%,#f3eee6 75%);background-size:200% 100%;animation:sh 1.2s infinite;border-radius:8px}
+.hero .sk{background:rgba(246,239,227,.15);animation:none}
+@keyframes sh{to{background-position:-200% 0}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+  <div class="hero"><p class="brand">新買醉餐酒館・宜蘭店</p>
+    <p class="lbl">本月累計營業額</p><div class="sk" style="height:50px;width:70%;margin-top:4px"></div>
+    <div class="sk" style="height:14px;width:55%;margin-top:10px"></div>
+    <div class="prog"></div></div>
+  <div class="sk" style="height:62px;margin:14px 0 22px;border-radius:16px"></div>
+  <div class="sk" style="height:300px"></div>
+</div>
+<script>
+function m(v){return '$'+Math.round(v).toLocaleString('en-US')}
+function render(D,stale){
+  var days=D.d.map(function(a){return{d:a[0],w:a[1],r:+a[2]||0,g:+a[3]||0}}),dim=D.dim;
+  var total=0,guests=0,max=0,bestI=-1;
+  days.forEach(function(x,i){total+=x.r;guests+=x.g;if(x.r>max){max=x.r;bestI=i}});
+  var n=days.length,avg=n?total/n:0,ticket=guests?total/guests:0,last=n?days[n-1]:null;
+  var lastDay=last?+String(last.d).split('/')[1]:0,pace=n&&lastDay<dim?total/n*dim:0,prog=dim?Math.round(lastDay/dim*100):0;
+  var rows=days.map(function(x,i){return{x:x,i:i}}).reverse().map(function(o){
+    var x=o.x,pct=max?Math.max(3,Math.round(x.r/max*100)):0,we=/六|日/.test(x.w),best=o.i===bestI,isLast=o.i===n-1;
+    return '<li class="row'+(we?' we':'')+'"><div class="dt"><b>'+x.d+'</b><span>週'+x.w+'</span></div>'+
+      '<div class="bar"><i style="width:'+pct+'%"'+(best?' class="best"':'')+'></i></div>'+
+      '<div class="amt"><b>'+m(x.r)+'</b><span>'+Math.round(x.g)+' 位'+(best?'・本月最高':isLast?'・最新':'')+'</span></div></li>'}).join('');
+  document.getElementById('app').innerHTML=
+    '<div class="hero"><p class="brand">新買醉餐酒館・宜蘭店</p>'+
+    '<p class="lbl">'+D.m+' 累計營業額</p><p class="big">'+m(total)+'</p>'+
+    '<p class="sub">'+(last?'共 '+n+' 天・更新到 '+last.d+'（週'+last.w+'）':'本月還沒有資料')+'</p>'+
+    '<div class="prog"><i style="width:'+prog+'%"></i></div>'+
+    '<div class="pace"><span>本月已過 '+lastDay+' / '+dim+' 天</span>'+(pace?'<span>照目前步調，月底約 <b>'+m(pace)+'</b></span>':'')+'</div></div>'+
+    '<div class="stats"><div class="stat"><span>平均每日</span><b>'+m(avg)+'</b></div><div class="stat"><span>來客合計</span><b>'+Math.round(guests)+'</b></div><div class="stat"><span>客單價</span><b>'+m(ticket)+'</b></div></div>'+
+    '<div class="h"><p>每日營業額</p><span>金色＝本月最高</span></div>'+
+    '<ul>'+(rows||'<li class="row">本月還沒有資料</li>')+'</ul>'+
+    '<p class="foot">資料來自店內營業日報，員工每天回報後自動更新'+(D.u?'（'+D.u+'）':'')+(stale?'・更新中…':'')+'。月底預估只是照目前平均推算。</p>';
+}
+function fail(){if(!window.__shown)document.getElementById('app').insertAdjacentHTML('beforeend','<p class="foot">讀取失敗，請稍後再開一次。</p>')}
+if(window.__data){render(window.__data,false)}
+else{try{var c=localStorage.getItem(KEY);if(c){render(JSON.parse(c),true);window.__shown=1}}catch(e){}}
+</script>
+</body>
+</html>
